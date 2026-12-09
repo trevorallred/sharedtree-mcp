@@ -1,6 +1,6 @@
 {
   "name": "sharedtree",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "One memory for all your AI assistants: connects the SharedTree MCP server and adds skills to organize, import and keep a local copy of your Tree.",
   "author": {
     "name": "Trevor Allred",
@@ -15,5 +15,8 @@
     "knowledge",
     "personal"
   ],
-  "privacyPolicyUrl": "https://sharedtree.com/privacy"
+  "privacyPolicyUrl": "https://sharedtree.com/privacy",
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://sharedtree.com/support",
+  "termsOfServiceUrl": "https://sharedtree.com/terms"
 }

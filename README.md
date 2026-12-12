@@ -24,6 +24,7 @@ This repository describes the hosted MCP server. The server itself is operated b
 | `trees` | List your Trees and which one new articles go in |
 | `propose_guidance`, `propose_tree_settings` | Propose a change to your guidance (instructions for all your assistants) or to a Tree's name or purpose; nothing changes until you approve it on the website |
 | `how_to` | The full steps of a SharedTree skill: recall, writing, splitting a Tree, organizing, audit |
+| `accept_invitation` | Accept or decline an invitation link someone sent you, as you, with no website sign-in. A link to connect with a person connects your accounts and puts any package it carries in your inbox; a link to join a Tree, or to share or follow one, is accepted on the website |
 | `export` | Export your Tree |
 | `ping` | Check the connection |
 

@@ -36,7 +36,7 @@ Full reference: [sharedtree.com/docs/api](https://sharedtree.com/docs/api) · Op
 This repository is also an installable plugin: `.mcp.json` connects the server, and `skills/` adds workflows that call SharedTree's tools:
 
 - **recall-from-my-tree**: read your Tree at the start of a conversation and whenever a person, place, project or decision comes up, and cite the articles used
-- **write-to-my-tree**: save facts without duplicates, with sources, Pacific time, and no secrets
+- **write-to-my-tree**: save facts without duplicates, with sources, Pacific time unless your guidance names another zone, and no secrets
 - **split-my-tree**: move part of your Tree into a new Tree for another audience, such as a household Tree shared with a spouse
 - **organize-my-tree**: file articles into folders, draft a root note, merge duplicates, add links, fix wrong facts
 - **audit-my-tree**: a read-only health check: stale hubs, duplicates, conflicts, orphans, broken links, misplaced content, suspected secrets

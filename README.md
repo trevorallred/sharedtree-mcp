@@ -27,7 +27,28 @@ This repository describes the hosted MCP server. The server itself is operated b
 | `export` | Export your Tree |
 | `ping` | Check the connection |
 
-If you share with other people, the server also lists sharing tools. The server is the source of truth for its tools.
+Connecting with people. Listed once you have a connection, a request to connect either way, or something in your inbox, and always when sharing is on for one of your Trees:
+
+| Tool | What it does |
+| --- | --- |
+| `people` | Your People: connections, who waits on you to accept a request to connect, and everyone you know on SharedTree (`find`); ask someone you know to connect (`request`); accept, ignore, end, block or unblock (`change`) |
+| `send_to_person` | Send a connected person a package (curated excerpts) or a question |
+| `inbox` | What connected people sent you, and recording what you kept |
+| `sent` | What you sent, and what each recipient did with it |
+| `changes`, `checkpoints` | What changed in a Tree since you last sent someone something |
+
+Sharing, listed when sharing is on for one of your Trees:
+
+| Tool | What it does |
+| --- | --- |
+| `invite` | Make a link to connect with a person (works for everyone), or to share a whole Tree |
+| `invitations` | List, cancel or renew your links |
+| `invite_person` | Make someone a member of a whole Tree |
+| `connections` | Review and decide connections between Trees |
+| `share_article`, `shared_updates` | Publish one article to a connected Tree; read what connected Trees changed |
+| `person_identities`, `propose_person_identity`, `dismiss_person_identity` | Confirm which account is the person an article is about |
+
+When people wait on you to connect, or packages wait in your inbox, `search` and `fetch` results say so. The server is the source of truth for its tools.
 
 Full reference: [sharedtree.com/docs/api](https://sharedtree.com/docs/api) · OpenAPI: [sharedtree.com/openapi.json](https://sharedtree.com/openapi.json)
 

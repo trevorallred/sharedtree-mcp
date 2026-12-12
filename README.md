@@ -23,6 +23,7 @@ This repository describes the hosted MCP server. The server itself is operated b
 | `list_forgotten`, `restore_article` | List recently forgotten articles and bring one back |
 | `trees` | List your Trees and which one new articles go in |
 | `propose_guidance`, `propose_tree_settings` | Propose a change to your guidance (instructions for all your assistants) or to a Tree's name or purpose; nothing changes until you approve it on the website |
+| `how_to` | The full steps of a SharedTree skill: recall, writing, splitting a Tree, organizing, audit |
 | `export` | Export your Tree |
 | `ping` | Check the connection |
 
@@ -32,13 +33,17 @@ Full reference: [sharedtree.com/docs/api](https://sharedtree.com/docs/api) · Op
 
 ## Plugin and skills
 
-This repository is also an installable plugin: `.mcp.json` connects the server, and `skills/` adds three workflows that call SharedTree's tools:
+This repository is also an installable plugin: `.mcp.json` connects the server, and `skills/` adds workflows that call SharedTree's tools:
 
-- **organize-my-tree**: tidy your articles: merge duplicates, add links, fix wrong facts
+- **recall-from-my-tree**: read your Tree at the start of a conversation and whenever a person, place, project or decision comes up, and cite the articles used
+- **write-to-my-tree**: save facts without duplicates, with sources, Pacific time unless your guidance names another zone, and no secrets
+- **split-my-tree**: move part of your Tree into a new Tree for another audience, such as a household Tree shared with a spouse
+- **organize-my-tree**: file articles into folders, draft a root note, merge duplicates, add links, fix wrong facts
+- **audit-my-tree**: a read-only health check: stale hubs, duplicates, conflicts, orphans, broken links, misplaced content, suspected secrets
 - **import-my-memories**: copy what an assistant already knows about you into SharedTree
 - **keep-a-local-copy**: download your Tree as Markdown with `@sharedtree/cli` and grep it
 
-The skills only orchestrate; the server owns the rules and instructions.
+The skills only orchestrate; the server owns the rules and instructions. The first five load their full steps from the server's `how_to` tool, which clients without skills use too.
 
 Install in Claude Code:
 

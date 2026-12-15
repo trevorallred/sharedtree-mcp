@@ -32,7 +32,7 @@ Connecting with people, listed to everyone:
 
 | Tool | What it does |
 | --- | --- |
-| `people` | Your People: connections, who waits on you to accept a request to connect, and everyone you know on SharedTree (`find`); ask someone you know to connect (`request`); accept, ignore, end, block or unblock (`change`) |
+| `people` | Your People: connections, who waits on you to accept a request to connect, everyone you know on SharedTree, and the people in your Trees you haven't invited yet (`find`); ask someone you know to connect (`request`); accept, ignore, end, block or unblock (`change`) |
 | `invite` | Make a link to connect with a person, optionally carrying a package; this works for everyone. Links to share, follow or connect a whole Tree need sharing on for that Tree |
 | `send_to_person` | Send a connected person a package (curated excerpts) or a question |
 | `inbox` | What connected people sent you, and recording what you kept |

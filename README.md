@@ -26,6 +26,7 @@ This repository describes the hosted MCP server. The server itself is operated b
 | `how_to` | The full steps of a SharedTree skill: recall, writing, splitting a Tree, organizing, audit |
 | `accept_invitation` | Accept or decline an invitation link someone sent you, as you, with no website sign-in. A link to connect with a person connects your accounts and puts any package it carries in your inbox; a link to join a Tree, or to share or follow one, is accepted on the website |
 | `export` | Export your Tree |
+| `import` | Bring in what someone sent you (a Markdown file, a ZIP of Markdown files, a SharedTree export ZIP, or a package in your inbox): preview its items first, then keep only the ones you choose, each in the Tree you pick. Nothing is saved until you confirm |
 | `ping` | Check the connection |
 
 Connecting with people, listed to everyone:

@@ -1,0 +1,2 @@
+# pnpm content store, if an install ever places it inside the checkout
+.pnpm-store/

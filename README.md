@@ -15,12 +15,12 @@ This repository describes the hosted MCP server. The server itself is operated b
 | Tool | What it does |
 | --- | --- |
 | `search` | Find articles in your Tree |
-| `fetch` | Read one article in full |
+| `fetch` | Read one article in full, or an earlier version of it with `version` (owners only) |
 | `backlinks` | List the articles that link to an article |
 | `create_article` | Add new articles |
 | `update_article` | Edit an article with small changes (earlier versions stay in its history) |
 | `forget` | Delete an article (after confirming with you); an owner can restore it for 30 days |
-| `list_forgotten`, `restore_article` | List recently forgotten articles and bring one back |
+| `list_forgotten`, `restore_article` | List recently forgotten articles and bring one back. With `version`, `restore_article` reverts an article to that earlier version, saved as a new version so the revert can be undone (owners only) |
 | `trees` | List your Trees and which one new articles go in |
 | `propose_guidance`, `propose_tree_settings` | Propose a change to your guidance (instructions for all your assistants) or to a Tree's name or purpose; nothing changes until you approve it on the website |
 | `how_to` | The full steps of a SharedTree skill: recall, writing, splitting a Tree, organizing, audit |

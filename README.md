@@ -22,7 +22,8 @@ This repository describes the hosted MCP server. The server itself is operated b
 | `forget` | Delete an article (after confirming with you); an owner can restore it for 30 days |
 | `list_forgotten`, `restore_article` | List recently forgotten articles and bring one back. With `version`, `restore_article` reverts an article to that earlier version, saved as a new version so the revert can be undone (owners only) |
 | `trees` | List your Trees and which one new articles go in |
-| `propose_guidance`, `propose_tree_settings` | Propose a change to your guidance (instructions for all your assistants) or to a Tree's name or purpose; nothing changes until you approve it on the website |
+| `propose_guidance` | Save your guidance (instructions for all your assistants): the assistant shows you the change, then saves it directly. You can see and restore every version on Account → Guidance at [sharedtree.com](https://sharedtree.com/account#guidance) |
+| `propose_tree_settings` | Propose a change to a Tree's name or purpose; nothing changes until you approve it on the website |
 | `how_to` | The full steps of a SharedTree skill: recall, writing, splitting a Tree, organizing, audit |
 | `accept_invitation` | Accept or decline an invitation link someone sent you, as you, with no website sign-in. A link to connect with a person connects your accounts and puts any package it carries in your inbox; a link to join a Tree, or to share or follow one, is accepted on the website |
 | `export` | Export your Tree |
